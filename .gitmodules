@@ -1,0 +1,6 @@
+[submodule "plugins/anthropics-knowledge-work"]
+	path = plugins/anthropics-knowledge-work
+	url = https://github.com/anthropics/knowledge-work-plugins
+[submodule "plugins/lool-founder-skills"]
+	path = plugins/lool-founder-skills
+	url = https://github.com/lool-ventures/founder-skills
